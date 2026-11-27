@@ -1,0 +1,19 @@
+{
+  "name": "privacy-hq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy HQ — Data Protection & Cybersecurity Simulation",
+  "scripts": {
+    "cap:init": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}
